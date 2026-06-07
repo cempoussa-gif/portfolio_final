@@ -1,0 +1,3 @@
+config/connexion.php
+images/projets/*
+!images/projets/.gitkeep
